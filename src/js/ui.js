@@ -62,9 +62,6 @@ export function initHamburgerMenu() {
 export function initLanguageMenu(setLang) {
   const langToggle = document.getElementById('lang-toggle')
   const langMenu = document.getElementById('lang-menu')
-  const hamburger = document.querySelector('.hamburger')
-  const nav = document.querySelector('nav')
-
   if (!langToggle || !langMenu) return
 
   langToggle.addEventListener('click', () => {

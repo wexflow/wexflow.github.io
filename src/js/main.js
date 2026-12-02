@@ -6,7 +6,8 @@ import {
   initThemeToggle,
   initCopyDockerCmd,
   initGitHubButton,
-  updateFooterYear
+  updateFooterYear,
+  initCookieNotice
 } from './ui.js'
 
 // Wait for DOM to be fully loaded before initializing the app
@@ -24,6 +25,7 @@ window.addEventListener('DOMContentLoaded', async () => {
     initThemeToggle()            // Light/dark mode toggle
     initCopyDockerCmd()          // Copy Docker command to clipboard
     updateFooterYear()           // Set current year in footer
+    initCookieNotice()           // Initialize cookie notice banner
     initGitHubButton()           // Load GitHub star button after DOM updates
   } catch (err) {
     console.error('Error during app initialization:', err)

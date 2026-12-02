@@ -1169,6 +1169,8 @@ footer a {
 
 .cookie-notice a {
   text-decoration: underline;
+  color: var(--cookie-notice-text);
+  font-weight: 500;
 }
 
 .cookie-notice button {
